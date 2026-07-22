@@ -1,0 +1,1 @@
+# managoli-pos
